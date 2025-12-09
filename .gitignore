@@ -1,0 +1,43 @@
+# Archivos compilados Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Carpetas generadas por compilación
+bin/
+build/
+dist/
+out/
+
+# Almacenamiento local (datos CSV)
+data/
+
+# NetBeans IDE
+nbproject/private/
+nbproject/build-impl.xml
+.netbeans_automatic_build
+.netbeans_update_resources
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos temporales del sistema
+*.log
+*.tmp
+.classpath
+.project
+.settings/
+
+# Archivo de configuración NetBeans (opcional; si quieres compartir proyecto):
+# Descomenta las líneas de abajo para excluir archivos de proyecto de NetBeans
+# nbproject/
+# build.xml
+# manifest.mf
